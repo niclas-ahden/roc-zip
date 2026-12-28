@@ -14,10 +14,6 @@ case "$(uname -s)" in
     sudo apt-get install -y -qq libarchive-tools
     command -v bsdtar > /dev/null
     ;;
-  Darwin)
-    # bsdtar, unzip and 7z are all on the macOS image already.
-    command -v bsdtar > /dev/null
-    ;;
   *)
     # Windows ships libarchive's tar as tar.exe. Cmd spawns bsdtar by name and
     # CreateProcess only resolves .exe, so a copy under that name is what
