@@ -13,8 +13,8 @@ View the API documentation at [https://niclas-ahden.github.io/roc-zip/](https://
 
 ```roc
 app [main!] {
-    pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.28.1/7brgwR8YUqfeGrkdfF1V4GPPN7DnP7ftqub9KcrTEZtr.tar.zst",
-    zip: "https://github.com/niclas-ahden/roc-zip/releases/download/0.2.3/H15dKDAKrMTpgSnC4eQUVqaSUeYW4Lw97hcNUvXBdnb1.tar.zst",
+    pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.29.0/9WyaGWRAjfxQYBS6Q1BkXR3F1mauDvLUzQDaQmLVAWWC.tar.zst",
+    zip: "https://github.com/niclas-ahden/roc-zip/releases/download/0.2.4/9qRYpvV8MLiHYnihQ5N2qDf8pTjdQ1GFEPDNSYbg17Y9.tar.zst",
 }
 
 import pf.Stdout
